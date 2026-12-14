@@ -1,0 +1,6 @@
+{
+ "name":"tamanash-chakraborty","version":"1.0.0","private":true,
+ "scripts":{"dev":"next dev","build":"next build --webpack","start":"next start","pwa":"node scripts/build-pwa.mts","typecheck":"tsc --noEmit"},
+ "dependencies":{"next":"16.3.4","react":"19.2.6","react-dom":"19.2.6","@vercel/blob":"2.9.0","lucide-react":"1.31.0","zod":"3.25.76"},
+ "devDependencies":{"@types/node":"22.19.19","@types/react":"19.2.14","@types/react-dom":"19.2.3","typescript":"5.9.3","sharp":"0.35.4","vite":"8.0.13"}
+}

@@ -1,0 +1,12 @@
+{
+ "id":"/", "name":"Tamanash — Inside My World", "short_name":"Tamanash",
+ "description":"Explore Tamanash Chakraborty’s projects, community and stories from Kolkata.",
+ "lang":"en-IN", "start_url":"/", "scope":"/", "display":"standalone",
+ "theme_color":"#080f29","background_color":"#080f29",
+ "icons":[
+  {"src":"/icon-192.png","type":"image/png","sizes":"192x192","purpose":"any"},
+  {"src":"/icon-512.png","type":"image/png","sizes":"512x512","purpose":"any"},
+  {"src":"/maskable-512.png","type":"image/png","sizes":"512x512","purpose":"maskable"}
+ ],
+ "shortcuts":[{"name":"Live apps","url":"/#project/apps"},{"name":"Socials","url":"/#project/socials"},{"name":"Start a project","url":"/#contact"}]
+}
